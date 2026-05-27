@@ -1,0 +1,12 @@
+{
+  "name": "CloudDrop",
+  "short_name": "CloudDrop",
+  "description": "Premium YouTube & TikTok downloader",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05050b",
+  "theme_color": "#7c3aed",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
